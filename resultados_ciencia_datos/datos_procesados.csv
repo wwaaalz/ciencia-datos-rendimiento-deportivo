@@ -1,0 +1,181 @@
+﻿id_registro,fecha_entrenamiento,hora_entrenamiento,deporte,categoria,sede,duracion_min,frecuencia_semanal,carga_percibida,duracion_min_atipico,frecuencia_semanal_atipico,carga_percibida_atipico
+DEP30000,2025-09-26,10:01,tenis,senior,centro deportivo sur,64.0,7.1,8.9,False,False,False
+DEP30001,2025-09-17,,tenis,senior,centro deportivo sur,40.0,1.5,25.0,False,False,True
+DEP30002,2025-09-28,09:45,tenis,adulto,centro deportivo norte,41.4,5.0,5.7,False,False,False
+DEP30003,2025-09-18,21:47,ciclismo,senior,centro deportivo norte,49.1,3.8,,False,False,False
+DEP30004,2025-09-24,06:35,atletismo,senior,centro deportivo norte,52.9,4.5,4.6,False,False,False
+DEP30005,2025-09-14,20:06,ciclismo,senior,centro deportivo sur,47.6,2.2,4.6,False,False,False
+DEP30006,2025-09-13,18:46,tenis,senior,complejo olímpico,85.3,5.4,4.6,False,False,False
+DEP30007,2025-02-09,13:30,ciclismo,adulto,complejo olímpico,58.2,6.9,6.9,False,False,False
+DEP30008,2025-08-09,16:59,futbol,juvenil,centro deportivo norte,91.9,6.8,11.2,False,False,False
+DEP30009,2025-09-19,12:43,natacion,juvenil,centro deportivo norte,61.4,5.5,2.1,False,False,False
+DEP30010,2025-09-25,17:28,tenis,senior,centro deportivo norte,73.1,2.4,6.8,False,False,False
+DEP30011,2025-09-14,14:25,atletismo,senior,centro deportivo norte,18.4,1.5,6.0,True,False,False
+DEP30012,2025-09-29,16:19,natacion,juvenil,centro deportivo sur,44.3,4.7,9.3,False,False,False
+DEP30013,2025-09-17,20:22,tenis,juvenil,centro deportivo sur,61.0,6.5,5.2,False,False,False
+DEP30014,2025-09-30,14:18,futbol,senior,centro deportivo norte,41.9,7.0,9.4,False,False,False
+DEP30015,2025-01-09,13:15,tenis,adulto,complejo olímpico,30.2,2.0,8.1,False,False,False
+DEP30016,2025-09-14,06:15,ciclismo,juvenil,complejo olímpico,74.0,2.9,4.6,False,False,False
+DEP30017,2025-09-13,06:32,tenis,senior,complejo olímpico,65.8,1.8,9.4,False,False,False
+DEP30018,2025-09-30,08:32,ciclismo,juvenil,complejo olímpico,34.5,6.7,8.6,False,False,False
+DEP30019,2025-05-09,15:15,natacion,juvenil,centro deportivo sur,64.8,5.4,2.8,False,False,False
+DEP30020,2025-03-09,19:07,natacion,adulto,centro deportivo norte,65.0,3.0,5.5,False,False,False
+DEP30021,2025-09-13,18:07,atletismo,senior,complejo olímpico,56.8,,6.2,False,False,False
+DEP30022,2025-02-09,19:38,natacion,senior,centro deportivo sur,59.6,5.9,9.6,False,False,False
+DEP30023,2025-11-09,15:45,futbol,senior,centro deportivo norte,40.1,1.9,7.1,False,False,False
+DEP30024,2025-06-09,10:23,atletismo,adulto,centro deportivo norte,71.2,0.0,7.8,False,False,False
+DEP30025,2025-09-22,08:21,atletismo,adulto,centro deportivo norte,54.9,5.4,9.6,False,False,False
+DEP30026,2025-08-09,21:30,futbol,senior,centro deportivo norte,70.8,5.6,8.7,False,False,False
+DEP30027,2025-09-21,07:16,tenis,adulto,centro deportivo norte,69.4,2.3,2.9,False,False,False
+DEP30028,2025-09-18,14:31,tenis,senior,complejo olímpico,44.2,1.4,5.0,False,False,False
+DEP30029,2025-09-28,08:05,natacion,juvenil,centro deportivo sur,50.9,2.8,6.8,False,False,False
+DEP30030,2025-09-25,14:13,futbol,adulto,centro deportivo norte,55.8,7.6,5.8,False,False,False
+DEP30031,2025-09-25,07:54,tenis,senior,centro deportivo norte,99.7,1.8,3.5,False,False,False
+DEP30032,2025-09-18,09:05,tenis,juvenil,complejo olímpico,63.3,5.4,2.2,False,False,False
+DEP30033,2025-04-09,06:42,ciclismo,juvenil,centro deportivo sur,58.3,2.9,5.6,False,False,False
+DEP30034,2025-07-09,06:42,ciclismo,adulto,complejo olímpico,52.4,4.5,,False,False,False
+DEP30035,2025-12-09,21:55,tenis,senior,centro deportivo sur,52.5,5.0,4.3,False,False,False
+DEP30037,2025-09-19,12:23,natacion,senior,centro deportivo sur,65.0,2.9,9.6,False,False,False
+DEP30038,2025-01-09,20:09,futbol,juvenil,centro deportivo sur,39.7,4.6,7.4,False,False,False
+DEP30039,2025-09-30,13:40,tenis,juvenil,complejo olímpico,40.9,4.4,8.8,False,False,False
+DEP30040,2025-09-16,16:30,futbol,senior,centro deportivo norte,44.4,3.9,5.6,False,False,False
+DEP30041,2025-01-09,,natacion,adulto,centro deportivo norte,70.5,5.0,9.6,False,False,False
+DEP30042,2025-09-24,18:05,ciclismo,senior,complejo olímpico,59.9,,4.8,False,False,False
+DEP30043,2025-09-28,19:31,futbol,senior,centro deportivo norte,89.5,2.1,2.5,False,False,False
+DEP30044,2025-07-09,18:14,futbol,juvenil,complejo olímpico,81.2,3.8,7.4,False,False,False
+DEP30045,2025-09-26,10:01,tenis,senior,complejo olímpico,79.9,4.0,9.0,False,False,False
+DEP30046,2025-12-09,14:24,tenis,adulto,centro deportivo norte,67.4,0.0,8.3,False,False,False
+DEP30047,2025-11-09,18:01,futbol,adulto,complejo olímpico,52.9,6.4,4.2,False,False,False
+DEP30048,2025-09-26,07:31,natacion,adulto,centro deportivo norte,51.9,3.2,6.9,False,False,False
+DEP30049,2025-09-28,11:12,atletismo,senior,complejo olímpico,68.5,2.8,9.7,False,False,False
+DEP30050,2025-09-13,17:18,tenis,senior,centro deportivo norte,61.7,4.1,5.6,False,False,False
+DEP30051,2025-09-22,10:12,tenis,senior,centro deportivo sur,62.7,3.7,5.9,False,False,False
+DEP30052,2025-09-15,18:38,atletismo,juvenil,complejo olímpico,,2.7,5.3,False,False,False
+DEP30053,2025-08-09,12:25,ciclismo,senior,centro deportivo norte,50.3,6.0,5.7,False,False,False
+DEP30054,2025-09-24,21:26,tenis,juvenil,complejo olímpico,56.9,5.4,7.2,False,False,False
+DEP30055,2025-09-16,21:34,ciclismo,adulto,centro deportivo norte,65.4,6.9,8.0,False,False,False
+DEP30056,2025-01-09,10:46,natacion,juvenil,centro deportivo sur,56.7,4.5,3.5,False,False,False
+DEP30057,2025-09-09,16:32,atletismo,senior,complejo olímpico,91.0,1.8,9.9,False,False,False
+DEP30058,2025-09-17,07:54,futbol,adulto,centro deportivo norte,54.8,5.3,11.1,False,False,False
+DEP30059,2025-09-28,11:02,atletismo,adulto,centro deportivo norte,67.0,5.9,6.8,False,False,False
+DEP30060,2025-09-25,12:07,ciclismo,adulto,centro deportivo norte,58.2,4.2,8.4,False,False,False
+DEP30061,2025-06-09,06:47,tenis,senior,centro deportivo sur,72.2,0.8,6.0,False,False,False
+DEP30062,2025-09-22,11:45,tenis,adulto,centro deportivo norte,58.7,6.9,7.9,False,False,False
+DEP30063,2025-08-09,06:59,tenis,juvenil,complejo olímpico,,1.1,3.6,False,False,False
+DEP30064,2025-09-19,18:19,futbol,juvenil,complejo olímpico,82.5,4.5,,False,False,False
+DEP30065,2025-04-09,15:56,ciclismo,juvenil,centro deportivo norte,83.5,2.1,8.0,False,False,False
+DEP30066,2025-09-28,11:13,ciclismo,senior,centro deportivo norte,52.7,4.0,9.2,False,False,False
+DEP30067,2025-02-09,10:43,futbol,adulto,centro deportivo norte,46.9,2.9,1.9,False,False,False
+DEP30068,2025-09-17,10:20,futbol,juvenil,centro deportivo norte,59.1,3.0,9.4,False,False,False
+DEP30069,2025-04-09,06:05,atletismo,senior,centro deportivo norte,52.0,5.0,4.9,False,False,False
+DEP30070,2025-09-09,17:45,futbol,juvenil,centro deportivo sur,60.1,2.4,8.4,False,False,False
+DEP30071,2025-09-24,13:06,natacion,adulto,centro deportivo norte,48.7,3.4,4.0,False,False,False
+DEP30072,2025-09-18,07:48,futbol,juvenil,centro deportivo norte,42.8,0.4,7.5,False,False,False
+DEP30073,2025-05-09,20:49,natacion,senior,complejo olímpico,63.0,7.1,2.8,False,False,False
+DEP30074,2025-09-09,13:49,futbol,adulto,centro deportivo norte,50.5,,5.7,False,False,False
+DEP30075,2025-09-19,10:09,futbol,senior,complejo olímpico,69.1,7.0,7.4,False,False,False
+DEP30076,2025-01-09,18:40,atletismo,juvenil,centro deportivo sur,75.0,3.3,10.7,False,False,False
+DEP30077,2025-09-15,10:05,tenis,juvenil,centro deportivo sur,85.9,6.9,4.3,False,False,False
+DEP30078,2025-09-20,09:46,atletismo,juvenil,centro deportivo norte,,5.1,7.3,False,False,False
+DEP30079,2025-09-26,06:00,ciclismo,senior,centro deportivo norte,64.0,3.5,7.8,False,False,False
+DEP30080,2025-09-22,10:23,futbol,senior,complejo olímpico,69.9,3.4,4.3,False,False,False
+DEP30081,2025-09-27,17:45,natacion,adulto,centro deportivo norte,49.7,7.3,5.5,False,False,False
+DEP30082,2025-07-09,20:08,natacion,senior,centro deportivo norte,50.1,4.0,10.0,False,False,False
+DEP30083,2025-09-28,08:56,tenis,juvenil,complejo olímpico,65.0,5.0,8.6,False,False,False
+DEP30084,2025-09-18,,ciclismo,adulto,complejo olímpico,26.4,4.4,8.7,False,False,False
+DEP30085,2025-12-09,09:26,atletismo,senior,centro deportivo sur,71.8,5.2,7.1,False,False,False
+DEP30087,2025-09-30,17:46,futbol,senior,complejo olímpico,57.3,4.8,5.2,False,False,False
+DEP30088,2025-09-17,15:38,atletismo,adulto,complejo olímpico,49.5,2.6,10.1,False,False,False
+DEP30089,2025-11-09,21:53,ciclismo,adulto,centro deportivo sur,81.4,6.6,5.7,False,False,False
+DEP30091,2025-09-15,08:02,futbol,senior,complejo olímpico,70.8,3.2,9.1,False,False,False
+DEP30092,2025-01-09,10:06,tenis,juvenil,centro deportivo norte,78.7,,5.7,False,False,False
+DEP30093,2025-09-13,15:07,atletismo,senior,complejo olímpico,63.1,4.7,4.5,False,False,False
+DEP30094,2025-09-09,19:21,ciclismo,adulto,centro deportivo sur,36.0,1.4,9.9,False,False,False
+DEP30095,2025-09-09,14:11,futbol,juvenil,centro deportivo sur,48.1,8.2,9.0,False,False,False
+DEP30096,2025-05-09,08:18,atletismo,senior,centro deportivo norte,68.2,5.9,5.9,False,False,False
+DEP30097,2025-02-09,15:15,futbol,juvenil,centro deportivo sur,50.3,5.7,7.8,False,False,False
+DEP30098,2025-02-09,15:20,ciclismo,adulto,complejo olímpico,36.9,7.3,6.4,False,False,False
+DEP30099,2025-10-09,20:54,ciclismo,adulto,centro deportivo sur,46.8,4.9,7.7,False,False,False
+DEP30100,2025-09-29,,futbol,adulto,centro deportivo norte,33.8,5.5,5.0,False,False,False
+DEP30101,2025-12-09,19:21,ciclismo,senior,centro deportivo norte,64.4,2.1,4.2,False,False,False
+DEP30102,2025-03-09,13:51,ciclismo,senior,centro deportivo sur,87.8,1.6,5.6,False,False,False
+DEP30103,2025-09-09,16:32,ciclismo,senior,centro deportivo norte,80.5,2.5,8.2,False,False,False
+DEP30104,2025-09-20,06:24,natacion,juvenil,centro deportivo sur,44.0,4.2,3.7,False,False,False
+DEP30105,2025-01-09,17:09,natacion,senior,complejo olímpico,54.4,5.4,2.1,False,False,False
+DEP30106,2025-09-21,20:03,natacion,juvenil,complejo olímpico,60.7,0.0,6.8,False,False,False
+DEP30107,2025-09-19,14:07,futbol,senior,complejo olímpico,,2.8,5.9,False,False,False
+DEP30108,2025-09-19,20:43,futbol,senior,centro deportivo sur,78.1,6.0,6.1,False,False,False
+DEP30109,2025-09-28,06:45,ciclismo,senior,centro deportivo sur,65.8,3.7,3.9,False,False,False
+DEP30110,2025-09-14,15:50,natacion,senior,complejo olímpico,51.7,5.8,5.9,False,False,False
+DEP30111,2025-09-09,12:44,ciclismo,juvenil,centro deportivo norte,46.9,7.4,,False,False,False
+DEP30112,2025-07-09,12:24,ciclismo,adulto,centro deportivo sur,54.4,7.7,7.2,False,False,False
+DEP30113,2025-08-09,09:13,atletismo,juvenil,centro deportivo sur,,4.9,1.0,False,False,False
+DEP30114,2025-03-09,18:57,atletismo,adulto,complejo olímpico,61.9,3.1,8.6,False,False,False
+DEP30115,2025-09-24,21:17,atletismo,senior,centro deportivo norte,57.7,2.9,5.5,False,False,False
+DEP30116,2025-09-23,21:34,tenis,senior,centro deportivo norte,47.9,5.8,7.8,False,False,False
+DEP30117,2025-09-21,13:58,tenis,juvenil,centro deportivo norte,64.4,1.5,1.9,False,False,False
+DEP30118,2025-09-23,18:23,atletismo,juvenil,centro deportivo norte,37.1,3.4,10.4,False,False,False
+DEP30119,2025-05-09,,atletismo,adulto,centro deportivo sur,67.3,4.1,4.6,False,False,False
+DEP30120,2025-05-09,10:21,atletismo,juvenil,centro deportivo sur,52.3,1.9,5.7,False,False,False
+DEP30121,2025-09-29,08:56,tenis,senior,complejo olímpico,64.1,,6.9,False,False,False
+DEP30122,2025-09-14,09:53,tenis,juvenil,centro deportivo norte,49.6,2.9,5.7,False,False,False
+DEP30123,2025-09-26,15:35,tenis,senior,centro deportivo sur,95.4,5.9,7.3,False,False,False
+DEP30124,2025-02-09,06:58,ciclismo,adulto,complejo olímpico,63.0,2.3,5.7,False,False,False
+DEP30125,2025-09-29,17:15,tenis,juvenil,centro deportivo norte,70.4,9.3,10.4,False,False,False
+DEP30126,2025-09-27,06:13,atletismo,juvenil,complejo olímpico,63.1,5.0,6.5,False,False,False
+DEP30127,2025-09-22,07:18,natacion,adulto,centro deportivo norte,52.0,6.0,6.0,False,False,False
+DEP30128,2025-09-23,16:09,ciclismo,juvenil,complejo olímpico,52.4,1.1,1.0,False,False,False
+DEP30129,2025-09-21,06:36,ciclismo,juvenil,complejo olímpico,48.5,6.6,3.4,False,False,False
+DEP30130,2025-11-09,14:27,atletismo,senior,complejo olímpico,85.3,4.4,4.5,False,False,False
+DEP30131,2025-09-18,06:51,tenis,juvenil,centro deportivo norte,41.1,2.1,9.2,False,False,False
+DEP30132,2025-09-16,19:11,natacion,adulto,complejo olímpico,52.5,0.7,5.6,False,False,False
+DEP30133,2025-09-18,15:15,tenis,adulto,complejo olímpico,,4.1,9.8,False,False,False
+DEP30134,2025-05-09,10:08,natacion,juvenil,complejo olímpico,65.9,1.2,4.4,False,False,False
+DEP30135,2025-11-09,11:50,futbol,adulto,centro deportivo norte,59.6,3.9,6.1,False,False,False
+DEP30136,2025-09-15,12:48,atletismo,juvenil,centro deportivo norte,87.4,6.9,7.2,False,False,False
+DEP30137,2025-08-09,17:06,atletismo,juvenil,centro deportivo norte,90.0,2.4,5.5,False,False,False
+DEP30138,2025-04-09,06:30,futbol,juvenil,centro deportivo norte,62.9,3.5,5.1,False,False,False
+DEP30139,2025-09-22,18:27,natacion,senior,centro deportivo sur,300.0,1.3,11.9,True,False,False
+DEP30140,2025-04-09,18:27,ciclismo,senior,centro deportivo sur,67.3,8.1,4.9,False,False,False
+DEP30141,2025-04-09,21:51,futbol,adulto,centro deportivo sur,50.1,4.8,4.6,False,False,False
+DEP30142,2025-09-18,20:40,futbol,adulto,complejo olímpico,86.6,3.6,6.4,False,False,False
+DEP30143,2025-07-09,14:35,ciclismo,senior,complejo olímpico,67.0,2.9,6.1,False,False,False
+DEP30144,2025-09-29,15:18,atletismo,juvenil,centro deportivo sur,67.4,4.1,6.7,False,False,False
+DEP30145,2025-09-09,12:19,tenis,senior,centro deportivo sur,71.5,2.8,10.2,False,False,False
+DEP30146,2025-09-18,09:28,ciclismo,juvenil,centro deportivo norte,53.6,6.6,8.4,False,False,False
+DEP30147,2025-09-27,09:47,natacion,adulto,complejo olímpico,66.3,2.8,,False,False,False
+DEP30148,2025-02-09,18:25,futbol,adulto,complejo olímpico,36.5,2.8,5.1,False,False,False
+DEP30149,2025-08-09,18:49,atletismo,adulto,centro deportivo sur,49.8,1.7,3.9,False,False,False
+DEP30150,2025-05-09,20:14,ciclismo,juvenil,centro deportivo norte,61.2,1.6,4.8,False,False,False
+DEP30151,2025-09-09,16:28,natacion,adulto,centro deportivo sur,49.7,4.7,10.8,False,False,False
+DEP30152,2025-06-09,11:23,ciclismo,adulto,centro deportivo sur,56.1,2.1,5.5,False,False,False
+DEP30153,2025-06-09,17:06,futbol,juvenil,centro deportivo norte,42.9,7.5,6.6,False,False,False
+DEP30154,2025-09-28,18:53,ciclismo,senior,centro deportivo sur,60.1,3.9,6.2,False,False,False
+DEP30155,2025-09-30,,natacion,adulto,centro deportivo sur,67.5,2.0,4.9,False,False,False
+DEP30157,2025-09-19,09:58,futbol,adulto,complejo olímpico,60.5,1.1,8.2,False,False,False
+DEP30158,2025-09-30,21:40,natacion,senior,centro deportivo sur,32.5,2.2,3.3,False,False,False
+DEP30159,2025-09-16,16:39,futbol,juvenil,complejo olímpico,41.3,4.6,5.0,False,False,False
+DEP30160,2025-09-22,06:29,atletismo,adulto,complejo olímpico,62.8,3.8,9.5,False,False,False
+DEP30161,2025-09-24,18:18,futbol,juvenil,complejo olímpico,41.6,4.2,,False,False,False
+DEP30162,2025-11-09,08:12,atletismo,adulto,centro deportivo norte,102.5,3.6,5.4,True,False,False
+DEP30163,2025-01-09,13:19,futbol,senior,complejo olímpico,58.5,5.2,11.7,False,False,False
+DEP30164,2025-09-18,08:31,ciclismo,senior,centro deportivo sur,73.4,2.7,6.2,False,False,False
+DEP30165,2025-09-17,20:23,futbol,senior,centro deportivo sur,80.2,5.0,5.0,False,False,False
+DEP30166,2025-09-22,17:57,atletismo,senior,centro deportivo sur,70.0,2.3,4.6,False,False,False
+DEP30167,2025-09-24,20:36,futbol,senior,centro deportivo norte,48.7,0.2,5.2,False,False,False
+DEP30168,2025-12-09,12:08,atletismo,senior,centro deportivo norte,47.1,5.8,8.3,False,False,False
+DEP30169,2025-09-13,16:28,tenis,senior,centro deportivo sur,71.4,6.9,2.9,False,False,False
+DEP30170,2025-05-09,14:47,natacion,senior,centro deportivo sur,95.3,3.2,9.4,False,False,False
+DEP30171,2025-09-27,13:18,atletismo,juvenil,centro deportivo sur,53.9,8.8,6.3,False,False,False
+DEP30172,2025-09-23,18:17,futbol,senior,centro deportivo norte,84.7,2.4,8.2,False,False,False
+DEP30173,2025-03-09,17:38,atletismo,senior,centro deportivo norte,71.0,4.4,7.7,False,False,False
+DEP30174,2025-05-09,12:41,tenis,adulto,centro deportivo norte,48.6,5.0,10.3,False,False,False
+DEP30175,2025-09-13,15:41,ciclismo,senior,complejo olímpico,49.2,1.5,10.7,False,False,False
+DEP30177,2025-09-29,18:27,atletismo,senior,centro deportivo sur,83.4,4.1,4.5,False,False,False
+DEP30178,2025-09-24,17:20,natacion,senior,centro deportivo sur,51.6,3.9,7.8,False,False,False
+DEP30179,2025-09-18,14:09,tenis,adulto,centro deportivo sur,74.9,6.8,5.5,False,False,False
+DEP30176,2025-03-09,20:27,futbol,juvenil,centro deportivo sur,22.3,3.3,7.6,False,False,False
+DEP30168,2025-12-09,12:08,atletismo,senior,centro deportivo norte,47.1,5.8,8.3,False,False,False
+DEP30164,2025-09-18,07:05,ciclismo,senior,centro deportivo sur,73.4,2.7,6.2,False,False,False
+DEP30083,2025-09-28,08:56,futbol,juvenil,complejo olímpico,65.0,5.0,8.6,False,False,False
+DEP30068,2025-09-17,10:20,futbol,adulto,centro deportivo norte,59.1,3.0,9.4,False,False,False
